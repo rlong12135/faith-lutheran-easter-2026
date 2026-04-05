@@ -6,43 +6,43 @@ const slides = [
   },
   {
     src: "assets/images/20260405_094805_362265849190086585.jpg",
-    title: "Color at the Entrance",
-    description: "Floral Easter details and bright cloths frame the first moments inside."
+    title: "Glass Doors at the Entrance",
+    description: "The front doors catch the daylight just inside the church entrance."
   },
   {
     src: "assets/images/20260405_094841_215294103894581721.jpg",
-    title: "Aisle Toward the Front",
-    description: "The sanctuary opens gradually, balancing stained glass, wood, and morning light."
+    title: "Fellowship Hall Prepared",
+    description: "Tables and chairs are set in place, ready for gathering later in the day."
   },
   {
     src: "assets/images/20260405_094908_3366800876261750795.jpg",
-    title: "Pews and Windows",
-    description: "Rows of pews draw the eye toward the color and story carried in the glass."
+    title: "Welcome Desk and Entry",
+    description: "The front entry feels warm and familiar, with flowers, windows, and a welcoming table."
   },
   {
     src: "assets/images/20260405_094937_8625006095367683692.jpg",
-    title: "Easter Details Up Front",
-    description: "The chancel and floral arrangements anchor the celebration with spring color."
+    title: "Steps Into the Main Hall",
+    description: "A broad stair and spring décor lead from the entrance into the heart of the building."
   },
   {
     src: "assets/images/20260405_095028_1512162560056318116.jpg",
-    title: "Stained Glass Along the Side",
-    description: "The side wall glows with blues and greens as the sanctuary fills with light."
+    title: "Quiet Seating Nook",
+    description: "A small seating area offers a calm corner before entering the sanctuary."
   },
   {
     src: "assets/images/20260405_095105_8653234858713646469.jpg",
-    title: "Looking Across the Nave",
-    description: "A side perspective shows the rhythm of wood arches and vivid windows."
+    title: "Spring Flowers Up Close",
+    description: "Bright Easter flowers bring a fresh burst of color into the room."
   },
   {
     src: "assets/images/20260405_095300_332387358663998462.jpg",
-    title: "Front and Center",
-    description: "The altar, organ pipes, and Easter flowers come into full view."
+    title: "He Is Beautiful",
+    description: "A floral display and banner bring a soft Easter message into focus."
   },
   {
     src: "assets/images/20260405_095325_8743735047513159551.jpg",
-    title: "Sanctuary From the Center Aisle",
-    description: "A centered view emphasizes the symmetry and warmth of the room."
+    title: "Cross and Rail at the Front",
+    description: "The front of the sanctuary is dressed with flowers, candles, and Easter color."
   },
   {
     src: "assets/images/20260405_095413_485482990580784690.jpg",
@@ -51,23 +51,23 @@ const slides = [
   },
   {
     src: "assets/images/20260405_095535_1843969939051822477.jpg",
-    title: "A Quiet Easter Corner",
-    description: "An intimate angle captures the empty pews before the full movement of the day."
+    title: "Scripture on the Wall",
+    description: "A close view of the sanctuary wall carries a steady promise alongside the cross."
   },
   {
     src: "assets/images/20260405_095607_6962601005813552829.jpg",
-    title: "Flowers and Cross",
-    description: "The Easter arrangement and cross draw the eye to the center of worship."
+    title: "Fishers of Men",
+    description: "Another wall display pairs carved imagery and words with the church’s brick backdrop."
   },
   {
     src: "assets/images/20260405_095648_5017864723131063769.jpg",
-    title: "Full Sanctuary Panorama",
-    description: "A wide view gathers wood, light, stained glass, and the front of the sanctuary into one frame."
+    title: "Sacred Art on Brick",
+    description: "Religious artwork hangs against the brick wall, adding another layer to the church interior."
   },
   {
     src: "assets/images/20260405_095925_8798483502825475666.jpg",
-    title: "Looking Toward the Altar",
-    description: "The longest view of the room brings the Easter morning atmosphere together."
+    title: "Wide View of the Sanctuary",
+    description: "A full look down the nave gathers the pews, stained glass, wood ceiling, and Easter setting into one frame."
   }
 ];
 
