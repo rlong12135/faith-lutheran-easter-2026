@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easter 2026 | Faith Lutheran</title>
+  <meta name="description" content="An Easter 2026 photo slideshow celebrating a morning at Faith Lutheran.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Faith Lutheran Bridgeport</p>
+        <h1>Easter 2026</h1>
+        <p class="hero-text">
+          A quiet, bright Easter morning remembered in stained glass, warm wood, spring color, and the welcome of the sanctuary.
+        </p>
+        <div class="hero-actions">
+          <a href="#slideshow" class="button button-primary">View Slideshow</a>
+          <button type="button" class="button button-secondary" id="toggleAutoplay">Pause Autoplay</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-inner">
+          <span class="hero-card-label">Season</span>
+          <strong>Easter Sunday</strong>
+          <span>Photos gathered April 5, 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="section-label">Celebration</p>
+          <h2>Light, color, and welcome.</h2>
+        </div>
+        <p>
+          This page presents the church photos as a full-screen slideshow with manual navigation, keyboard controls, autoplay, and a filmstrip so visitors can move through the morning at their own pace.
+        </p>
+      </section>
+
+      <section class="slideshow-section" id="slideshow" aria-label="Easter photo slideshow">
+        <div class="slideshow-frame">
+          <div class="glow glow-left"></div>
+          <div class="glow glow-right"></div>
+          <figure class="slide-card">
+            <div class="slide-image-wrap">
+              <img id="slideImage" src="" alt="">
+            </div>
+            <figcaption class="slide-meta">
+              <div>
+                <p class="section-label">Photo <span id="slideCounter"></span></p>
+                <h3 id="slideTitle"></h3>
+              </div>
+              <p id="slideDescription"></p>
+            </figcaption>
+          </figure>
+          <button class="nav-button nav-prev" id="prevSlide" aria-label="Previous slide">‹</button>
+          <button class="nav-button nav-next" id="nextSlide" aria-label="Next slide">›</button>
+        </div>
+
+        <div class="slideshow-controls">
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <div class="thumb-strip" id="thumbStrip" aria-label="Slide selector"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
